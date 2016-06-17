@@ -2,7 +2,7 @@
 
 The DAISY Pipeline 2 is a piece of software that allows you to convert, upgrade, validate, generate audio for, and produce Braille from your e-books. It has built-in support for formats like EPUB and DAISY. 
 
-The Pipeline comes with a considerable number of scripts for the actions described above. Third parties may develop their own scripts. We may also release new scripts. All such add-ons and updates are managed with auto-updating.
+The Pipeline comes with a considerable number of scripts for the actions described above. They are indexed at the bottom of this page.
 
 ## Installation
 
