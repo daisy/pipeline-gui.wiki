@@ -10,18 +10,22 @@ TBD
 
 ## Quick Start
 
-Start the GUI by selecting the "DAISY Pipeline 2" icon on your desktop. 
+Start the Pipeline 2 user interface by selecting the "DAISY Pipeline 2" icon on your desktop. 
 
 A window should come up:
+
 [[https://github.com/daisy/pipeline-gui/blob/master/docs/img/window-init.png|alt=Pipeline window]]
 
 Start your job with **`File->New job`**, or by pressing **`Cmd+N`**
+
 [[https://github.com/daisy/pipeline-gui/blob/master/docs/img/menu-file.png|alt=File menu]]
 
 A job window creation appears. Select a script from the drop-down menu:
+
 [[https://github.com/daisy/pipeline-gui/blob/master/docs/img/menu-scripts.png|alt=Scripts menu]]
 
 Fill out the form (which is a bit different for each script):
+
 [[https://github.com/daisy/pipeline-gui/blob/master/docs/img/new-job-daisy202-epub3.png|alt=New job form]]
 
 Select **`Run`** to run or press **`Cmd+R`**.
@@ -85,23 +89,23 @@ This document.
 
 ## Included Scripts
 
-* DAISY 2.02 to EPUB 3
+* [DAISY 2.02 to EPUB 3](https://code.google.com/archive/p/daisy-pipeline/wikis/DAISY202ToEPUB3Doc.wiki)
 * DAISY 2.02 Validator
 * DAISY 3 to EPUB 3
 * DTBook to DAISY 3
 * DTBook to EPUB 3
 * DTBook to HTML
-* DTBook to PEF
-* DTBook to ZedAI
-* DTBook Validator
+* DTBook to PEF 
+* [DTBook to ZedAI](https://code.google.com/archive/p/daisy-pipeline/wikis/DTBookToZedAIDoc.wiki)
+* [DTBook Validator](https://code.google.com/archive/p/daisy-pipeline/wikis/DTBookValidator.wiki)
 * EPUB 3 to DAISY 2.02
 * EPUB 3 to PEF
 * HTML to EPUB 3
 * HTML to PEF
-* NIMAS Fileset Validator
+* [NIMAS Fileset Validator](https://code.google.com/archive/p/daisy-pipeline/wikis/NimasFilesetValidator.wiki)
 * ZedAI to EPUB 3
 * ZedAI to HTML
-* ZedAI to PEF
+* [ZedAI to PEF](https://code.google.com/archive/p/daisy-pipeline/wikis/ZedAIToPEFDoc.wiki)
 
 
 ## Troubleshooting
