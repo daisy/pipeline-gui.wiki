@@ -14,31 +14,31 @@ Start the Pipeline 2 user interface by selecting the "DAISY Pipeline 2" icon on 
 
 A window should come up:
 
-[[https://github.com/daisy/pipeline-gui/blob/master/docs/img/window-init.png|alt=Pipeline window]]
+![Pipeline window](https://raw.githubusercontent.com/daisy/pipeline-gui/master/docs/img/window-init.png)
 
 Start your job with **`File->New job`**, or by pressing **`Cmd+N`**
 
-[[https://github.com/daisy/pipeline-gui/blob/master/docs/img/menu-file.png|alt=File menu]]
+![File menu](https://raw.githubusercontent.com/daisy/pipeline-gui/master/docs/img/menu-file.png)
 
 A job window creation appears. Select a script from the drop-down menu:
 
-[[https://github.com/daisy/pipeline-gui/blob/master/docs/img/menu-scripts.png|alt=Scripts menu]]
+![Scripts menu](https://raw.githubusercontent.com/daisy/pipeline-gui/master/docs/img/menu-scripts.png)
 
 Fill out the form (which is a bit different for each script):
 
-[[https://github.com/daisy/pipeline-gui/blob/master/docs/img/new-job-daisy202-epub3.png|alt=New job form]]
+![New job form](https://raw.githubusercontent.com/daisy/pipeline-gui/master/docs/img/new-job-daisy202-epub3.png)
 
 Select **`Run`** to run or press **`Cmd+R`**.
 
 The job appears in the sidebar, along with its status. 
 
-[[https://github.com/daisy/pipeline-gui/blob/master/docs/img/job-running.png|alt=Job running]]
+![Job running](https://raw.githubusercontent.com/daisy/pipeline-gui/master/docs/img/job-running.png)
 
 While one job is running, you may start another via **`File->New job`**.
 
 When a job is done, its status will be updated to `Done`. you may view the results by selecting the completed job in the sidebar and selecting one or more links to files in the **Results** list.
 
-[[https://github.com/daisy/pipeline-gui/blob/master/docs/img/job-done.png|alt=Job done]]
+![Job done](https://raw.githubusercontent.com/daisy/pipeline-gui/master/docs/img/job-done.png)
 
 To view the folder containing all the results, point your file browser to the directory you specified for Pipeline output in the new job form.
 
