@@ -89,24 +89,25 @@ This document.
 
 ## Included Scripts
 
-* [DAISY 2.02 to EPUB 3](https://code.google.com/archive/p/daisy-pipeline/wikis/DAISY202ToEPUB3Doc.wiki)
-* DAISY 2.02 Validator
-* DAISY 3 to EPUB 3
-* DTBook to DAISY 3
-* DTBook to EPUB 3
-* DTBook to HTML
-* DTBook to PEF 
-* [DTBook to ZedAI](https://code.google.com/archive/p/daisy-pipeline/wikis/DTBookToZedAIDoc.wiki)
-* [DTBook Validator](https://code.google.com/archive/p/daisy-pipeline/wikis/DTBookValidator.wiki)
-* EPUB 3 to DAISY 2.02
-* EPUB 3 to PEF
-* HTML to EPUB 3
-* HTML to PEF
-* [NIMAS Fileset Validator](https://code.google.com/archive/p/daisy-pipeline/wikis/NimasFilesetValidator.wiki)
-* ZedAI to EPUB 3
-* ZedAI to HTML
-* [ZedAI to PEF](https://code.google.com/archive/p/daisy-pipeline/wikis/ZedAIToPEFDoc.wiki)
-
+* [DAISY 2.02 Validator](http://daisy.github.io/pipeline/modules/daisy202-validator)
+* [DAISY 2.02 to EPUB 3](http://daisy.github.io/pipeline/modules/daisy202-to-epub3)
+* [DAISY 3 to DAISY 2.02](http://daisy.github.io/pipeline/modules/daisy3-to-daisy202)
+* [DAISY 3 to EPUB 3](http://daisy.github.io/pipeline/modules/daisy3-to-epub3)
+* [DTBook Validator](http://daisy.github.io/pipeline/modules/dtbook-validator)
+* [DTBook to DAISY 3](http://daisy.github.io/pipeline/modules/dtbook-to-daisy3)
+* [DTBook to EPUB3](http://daisy.github.io/pipeline/modules/dtbook-to-epub3)
+* [DTBook to HTML](http://daisy.github.io/pipeline/modules/dtbook-to-html)
+* [DTBook to PEF](http://daisy.github.io/pipeline/modules/braille/dtbook-to-pef)
+* [DTBook to ZedAI](http://daisy.github.io/pipeline/modules/dtbook-to-zedai)
+* [EPUB 3 Validator](http://daisy.github.io/pipeline/modules/epub3-validator)
+* [EPUB 3 to DAISY 2.02](http://daisy.github.io/pipeline/modules/epub3-to-daisy202)
+* [EPUB 3 to PEF](http://daisy.github.io/pipeline/modules/braille/epub3-to-pef)
+* [HTML to EPUB3](http://daisy.github.io/pipeline/modules/html-to-epub3)
+* [HTML to PEF](http://daisy.github.io/pipeline/modules/braille/html-to-pef)
+* [NIMAS Fileset Validator](http://daisy.github.io/pipeline/modules/nimas-fileset-validator)
+* [ZedAI to EPUB 3](http://daisy.github.io/pipeline/modules/zedai-to-epub3)
+* [ZedAI to HTML](http://daisy.github.io/pipeline/modules/zedai-to-html)
+* [ZedAI to PEF](http://daisy.github.io/pipeline/modules/braille/zedai-to-pef)
 
 ## Troubleshooting
 
