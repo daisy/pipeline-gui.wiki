@@ -4,10 +4,6 @@ The DAISY Pipeline 2 is a piece of software that allows you to convert, upgrade,
 
 The Pipeline comes with a considerable number of scripts for the actions described above. They are indexed at the bottom of this page.
 
-## Installation
-
-TBD
-
 ## Quick Start
 
 Start the Pipeline 2 user interface by selecting the "DAISY Pipeline 2" icon on your desktop. 
@@ -111,4 +107,4 @@ This document.
 
 ## Troubleshooting
 
-If you need assistance, please use the [forums](http://www.daisy.org/forums/pipeline-2) or submit a bug report [TODO].
+If you need assistance, please use the [forums](http://www.daisy.org/forums/pipeline-2).
